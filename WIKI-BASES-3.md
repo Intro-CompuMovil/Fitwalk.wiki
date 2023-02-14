@@ -54,7 +54,7 @@ Jesus Molina:
 
 
 
-[INSERTAR DESCRIPCIÓN]
+Estudiante de ingeniería de sistemas 6 semestre y si Dios quiere salgo en el 9. #Jarrimaguaia
 
 
     
