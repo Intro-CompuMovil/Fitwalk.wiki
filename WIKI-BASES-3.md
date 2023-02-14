@@ -14,7 +14,6 @@ Intregrantes:
 
 
 
-
 [Insertar Biografia]   
 
 
@@ -34,7 +33,7 @@ David Anteliz:
 
   
 Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana en séptimo semestre  
-Cucuteño, fan de My chemical romance y el rock #emonotdead 
+Cucuteño, fan de My chemical romance y el rock.     #emonotdead 
 
 
 
