@@ -32,7 +32,7 @@ David Anteliz:
 
 
   
-Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana en séptimo semestre  
+Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana en séptimo semestre, actualmente campeón de la serie A italiana.
 Cucuteño, fan de My chemical romance y el rock.     #emonotdead 
 
 
@@ -54,7 +54,7 @@ Jesus Molina:
 
 
 
-Estudiante de ingeniería de sistemas 6 semestre y si Dios quiere salgo en el 9. #Jarrimaguaia
+Estudiante de ingeniería de sistemas 6 semestre y si Dios quiere salgo en el 9, nominado al balon de oro del año 2022. #Jarrimaguaia
 
 
     
