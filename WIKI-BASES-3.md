@@ -32,7 +32,7 @@ David Anteliz:
 
 
   
-Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana en séptimo semestre, actualmente campeón de la serie A italiana.
+Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana en séptimo semestre, actualmente campeón de la serie A italiana,
 Cucuteño, fan de My chemical romance y el rock.     #emonotdead 
 
 
