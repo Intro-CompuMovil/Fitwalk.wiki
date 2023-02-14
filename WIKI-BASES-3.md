@@ -12,6 +12,19 @@ Intregrantes:
 David Anteliz:    
 ![image](https://user-images.githubusercontent.com/88104844/218620050-cb460bee-0b5d-42f3-9f50-9266d37b8b97.png)    
 Estudiante de Ingeniería de sistemas de la pontificia universidad javeriana en séptimo semestre  
-Cucuteño y aficionado del Cúcuta deportivo #Ascenso2023.    
+Cucuteño y aficionado del Cúcuta deportivo #Ascenso2023.  
+
+
+
+Jesus Molina:  
+
+
+![image](https://user-images.githubusercontent.com/88104844/218620670-84e258f8-2c8a-46b0-a4a0-b6292c810430.png)
+
+
+[INSERTAR DESCRIPCIÓN]
+
+
+    
 
 
