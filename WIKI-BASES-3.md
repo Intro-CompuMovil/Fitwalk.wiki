@@ -14,7 +14,7 @@ Intregrantes:
 
 
 
-[Insertar Biografia]   
+Estudiante de ingeniería de sistemas y de ciencia de datos, ya ni se en que semestre voy, pero me gambeteo a todos los defensas.     
 
 
 
